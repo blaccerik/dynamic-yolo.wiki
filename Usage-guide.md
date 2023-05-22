@@ -6,23 +6,32 @@
 - Users are used to track annotation owners
 - go to http://localhost:5000/swagger/#/User%20Requests/post_users  
 
-![image](uploads/25ef56067e5f8e7ccb02afd0f6165f46/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/61302483-aece-4f3f-9cf2-767b227dd75a)
+
 
 - click "Try it out"  
 
-![image](uploads/354ec18d222b14d74691d77662ac8841/image.png)  
+ 
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/d83aaa2f-786c-43b5-939f-3011fb7d8f52)
+
 
 - modify the name to your liking  
 
-![image](uploads/f04cbaf91859a1797f9fb5eb91961718/image.png)  
+ 
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/752c4cec-78ad-4c36-bfac-e3e6c7f58bb0)
+
 
 - click "Execute"  
 
-![image](uploads/4170e3322af55516203c510ebbe37f2b/image.png)  
+ 
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/3b82c66c-961a-4464-8a42-a75345bcf1e6)
+
 
 - if you scroll a bit down you should see something like this.
 
-![image](uploads/7ae1249296be980de1e4f50a9f7f26f5/image.png)  
+ 
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/6cb172b6-cf84-481b-8993-da63afc20369)
+
 
 - now you have created a user. If want to do the same via terminal you can use curl. Example can be found in the response
 </details>
