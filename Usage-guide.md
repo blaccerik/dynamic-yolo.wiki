@@ -42,18 +42,21 @@
 - Projects are used to track images, models and annotations.
 - go to http://localhost:5000/swagger/#/Project%20Requests/post_projects
 
-![image](uploads/eb6eac3a801fc95c15c996324bac40f0/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/9c2c1964-9369-432d-952b-0fdcdb530758)
+
 
 - give your project a name and change its initial settings to your liking. Its important that these settings are set correctly as current system doesn't support changing them when models have been trained.
 - "initial_model" - initial yolo backbone file name. Values can be: "yolov5n", "yolov5s","yolov5m","yolov5l","yolov5x"
 - "max_class_nr" - maximum number of different classes/objects your model is going to be detecting
 - "img_size" - image size when its going into the model. Database can still hold larger images
 
-![image](uploads/f071f872ce4f76311166ad7efd3a0fbf/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/77c07f5e-11ac-48de-86a9-f11324229d4d)
+
 
 - execute the request and you should see something like this  
 
-![image](uploads/7c890915a51fc1b3db4a5fe8a61432d5/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/336dd757-c704-4eb9-bc1e-3d26e0277ca2)
+
 
 - Each project is given a unique id when its created. In this case it was 10.
 
@@ -64,11 +67,13 @@
 
 - to view settings go to http://localhost:5000/swagger/#/Project%20Requests/get_projects__project_id__settings
 
-![image](uploads/57b78e69fc769e9523914b1f2ad8c8a9/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/46285e13-cc31-42b0-b32e-b1dd9d656f57)
+
 
 - enter the project id we got from earlier and click execute
 
-![image](uploads/b9a19980c9e0daa01bf9e397a26c9a7e/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/a0b464da-6f8e-41aa-a048-f44f1b026512)
+
 
 - "epochs" - number epochs you want 1 training session to last  
 - "batch_size" - batch size when training and testing the models, larger batch size trains faster but needs more gpu memory  
@@ -98,17 +103,18 @@
 - If any of the settings are not to your liking then most of them can be changed at http://localhost:5000/swagger/#/Project%20Requests/put_projects__project_id__settings
 - Keep in mind that not all settings can be changed.
 
-![image](uploads/653715aab5af16225375ee6d63e5bbf1/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/f5a2f685-6c0e-405d-8fc6-de7cf5ac3231)
 
 - You dont need to change all the settings at once
 
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/1ef5f5ae-37d9-4e53-bf30-8b50ace59f63)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/706970fe-e41c-45cd-9235-79ad09db79d5)
 
-![image](uploads/e858a0eb9015cde331a731cfe9891fa3/image.png)
-![image](uploads/f0bb858f541b569e9ad5f8ccb73ceff7/image.png)
 
 - lets view the settings now
 
-![image](uploads/59cb7cf1865d7cd7256824bd637fcd94/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/2e49167f-e519-48c6-9450-233cc28d9cc3)
+
 
 - as you can see "epochs" have been changed
 </details>
