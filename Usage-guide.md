@@ -312,13 +312,15 @@
 - do get general view of results go to http://localhost:5000/swagger/#/Results%20Requests/get_results
 - and modify query parameter to your liking
 
-![image](uploads/91319abd84205cf421555b226782d66e/image.png)
-![image](uploads/8dccd4800e57bb58f04a513174055072/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/aadec05f-0fcd-406f-9242-bd1c1df55b47)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/fe7302f8-1283-4bad-9c0c-08e00bdc6a53)
+
 
 - to get more detailed view go to http://localhost:5000/swagger/#/Results%20Requests/get_results__result_id_
 - and enter result id
 
-![image](uploads/19295f5d06bcce28ebae9f74df534213/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/07c75bcb-bffd-442d-acea-2ba60da5c3b5)
+
 
 
 - here we can see all metric, losses and ap (average precision) per class
@@ -331,22 +333,22 @@
 
 - to view data about projects images go to http://localhost:5000/swagger/#/Project%20Requests/get_projects__project_id__images
 
-![image](uploads/f0f62eb3a8e0abbe27becf1c500801d0/image.png)
-![image](uploads/bcad3dfeab138865e9382bfbd9257ca3/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/886266f9-8ade-40ea-97c2-4296e95e59b8)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/b20c1c09-55ff-45f0-90a1-fbbeaab18a9e)
 
 
 - there you can see a list of images and data about them, like which models they have helped train, which annotations are related to them and which subset they belong in
 - to view to image you can go to http://localhost:5000/swagger/#/Images%20Requests/get_images__image_id_
 
-![image](uploads/c2f6fad2e9c43d096e7556360312c216/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/66565dea-6021-4a35-b11a-04e496a558a4)
 
 - lets enter a image id
 
-![image](uploads/742a1fcddd6b8bd1741cb46d047e8f7f/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/f927ad39-98a5-41b1-af47-642347caec53)
 
 - normal image
 
-![image](uploads/4d779b2bfdbdd632f115f74014b62a0e/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/fb4e139c-dbcb-4d04-96af-8ceac5811db0)
 
 - there are different query parameters
 - "error_id" - only show certain error 
@@ -354,34 +356,34 @@
 - "model_id" - show all annotations made by a certain model. You can also enter "latests" to use latest model in that project or "all" to show all model annotations at once. 
 - lets set "show_annotation" to true
 
-![image](uploads/935db8c6805d6547dd578aa004fec891/image.png)
-![image](uploads/450aa07e1a0cefe9ddfc7d5825cc902f/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/61207419-d5c9-4c81-a5af-974f0675e2be)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/edf81f38-fe90-417b-8d14-ef464a36a3ad)
 
 - each bounding box has class id (first number) and annotation id (second number)
 - if we wish to see names of objects we need to upload classes to project
 - this can be done at http://localhost:8080/swagger/#/Project%20Requests/post_projects__project_id__upload_classes
 
-![image](uploads/12ab60a3da3e9c8c617cc6fb4fe5cf85/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/a5077db9-a31c-426d-9064-b9c39c1f423d)
 
 - we need to upload a txt file with all the classes explained like so
 
-![image](uploads/f602817ff904ec13b8f8f175191b83ee/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/39404f61-6d74-45fc-8d98-14bb8729916a)
 
 - once we have uploaded it lets see the same image again with "show_annotation" true
 
-![image](uploads/ed42318d98385118d9957b324e8328de/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/b2c8a0d0-8543-4a90-a4e8-347c5fc02bc4)
 
 - now there are names for class ids. Now its more human readable
 - if this image's project has "always_check" setting set to true and we have a trained it with it or we have manually added project to queue with task "check" then there is data about its errors in the database. 
 - If we set "model_id" to "all" we can see them all
 
-![image](uploads/28058625c86b6a0fde79af3641869772/image.png)
-![image](uploads/2384eaea0e16a4f9e97dda4467224779/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/fc9a666d-5367-4630-b7c4-cff1569127ed)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/c1f0ee43-be11-469e-b773-5c945f6b1984)
 
 - as you can see there is a lot of data so lets same thing but use "latest"
 
-![image](uploads/dcf497248c5f0b822b5e2c8faaccaf6c/image.png)
-![image](uploads/1d9e179d53c51b0cfa7477eaabeffb63/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/4ca9f604-6cea-45ca-a288-8b09edc7ed95)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/8b306c53-8e2a-49c4-8d9f-fb6f297f2251)
 
 - all the green boxes are human made annotation that the model managed to find succesfully
 - all the yellow ones are which model didn't find or had a mismatch (size / class was too different)
@@ -390,9 +392,9 @@
 - to get this info in json go to http://localhost:5000/swagger/#/Images%20Requests/get_images__image_id__errors
 - and enter image id
 
-![image](uploads/fc03e5438009f7be4c410c7bdd71fb8b/image.png)
-![image](uploads/f52858674d0a4235150f3865627852e2/image.png)
-![image](uploads/97f9a16d5b4446b4993501d275efa6f2/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/72434752-fade-4e6d-8dfb-75e66f8431bf)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/a54e568c-dce1-4178-9d0c-9f6a261de258)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/659290d6-5218-4198-9a3c-668e585281bd)
 
 "missing_human_annotations" - shows all model made annotations that didnt match to any human made ones
 "missing_model_annotations" - shows all human made annotations that human didnt see
@@ -406,41 +408,44 @@
 
 - to view projects annotations you can go to http://localhost:5000/swagger/#/Project%20Requests/get_projects__project_id__annotations
 
-![image](uploads/f9a412cd7333918a30fc67d292af17ca/image.png)
-![image](uploads/246e716c6788ba56c8e77879b67cdc37/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/217e78ef-c44a-4593-9f6c-7e8f4145656d)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/f236a000-8434-4096-8f67-67a9175c0e7a)
+
 
 - here you get general info about annotations
 - to see more go to http://localhost:5000/swagger/#/Annotations%20Requests/get_annotations__annotation_id_
 
-![image](uploads/a79c6edd3b1f89c8c74f895b5a1d68cb/image.png)
-![image](uploads/810d8085a5814567c91688fb08be1b28/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/ddba443f-60f0-4dec-bbe6-1175aaf8a3ec)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/c659481a-b3c9-4e99-a358-f2a3fb2ba399)
 
 - if we wish to edit a annotation we can do that here http://localhost:8080/swagger/#/Annotations%20Requests/put_annotations__annotation_id_
 
-![image](uploads/689a96ad572ad2552ac9ad2124f81d00/image.png)
-![image](uploads/a37c9f32344c37442a04dc77acb09e35/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/61efec62-176b-4270-b743-c0466f058ad7)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/3f7da755-46a8-441b-a8dc-a467d4574328)
+
 
 - lets see if it worked
 
-![image](uploads/9c42c4ee8f730ab8fcf3f7c0a55c4789/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/64c8c61a-e6bc-4720-bbd1-079e72bf7294)
+
 
 - if we want to remove an annotation we can to that here http://localhost:8080/swagger/#/Annotations%20Requests/delete_annotations__annotation_id_
 
-![image](uploads/c7643f564576367acaf91644d9e8a0b3/image.png)
-![image](uploads/aaba81f8f832f8a5e96aff38fc04911d/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/c868482e-cb28-4f49-b69f-7c4f7aea74e4)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/06a3a84d-d884-45e7-897c-4c41f74f4b2d)
 
 - and if we search it
 
-![image](uploads/760fddc6a7c3ff70dbb6f289c5be8f8a/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/adc4650f-7bde-4d14-b380-6a51ccac6002)
 
 - we can also manually add annotations here http://localhost:8080/swagger/#/Annotations%20Requests/post_annotations
 
-![image](uploads/c24b4178a8a11a975ce66d9fd208b05e/image.png)
-![image](uploads/ba6dee1e243d0f0d3fd6244db84c0669/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/b51553e8-f9d5-4c52-8673-1a83ace5bca0)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/1e53db33-d136-4eec-bbed-fff9c23f61b1)
 
 - and if we search it
 
-![image](uploads/bb691cee8e7ab1c39183e2b86ce8b8b0/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/ae4a51e5-bee3-41dc-bc79-93b05f506e92)
 
 </details>
 
@@ -450,8 +455,8 @@
 - If project has been "checked" meaning it has "always_check" true or user has manually added it to queue with task "check" then it generated data about the errors
 -  we can see that data at http://localhost:8080/swagger/#/Project%20Requests/get_projects__project_id__errors
 
-![image](uploads/37da51d5f88a36160ab560a1076a625b/image.png)
-![image](uploads/ac6084981c219424fff8abbc73080c41/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/660c7b9b-03e4-44d3-8248-990a3e825c75)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/be5ed68c-ba6b-43a1-8c20-7b7a9523693d)
 
 - here we see a list of potential errors
 - they are sorted using the weights in the project settings. Currently we used the default ones. The ones at the top are most likely to be errors
@@ -459,13 +464,13 @@
 
 - lets enter image_id and error_id
 
-![image](uploads/f5dbd6c4cc31018401cdf7f0a82d9237/image.png)
-![image](uploads/b9d9fd456a9ee3d3ba327d1c3f132cf5/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/6a1973e0-6133-48d2-96bb-8172d6ab6428)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/e39c9ff1-3458-4763-8e65-1df5f034ef15)
 
 - yellow one is human made and as we can see its wrong
 - we can use the /annotations get, put, delete, post to write changes or we can use http://localhost:8080/swagger/#/Annotations%20Requests/post_annotations__annotation_error_id_
 
-![image](uploads/26da27fb25e0ebf66a59c3682a7525b2/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/ff712b34-0e4d-46ee-92ae-5c6f9f257bab)
 
 - here we only need to enter error id (38256), and "keep" value. "keep" has 4 different values
 - "model" - you wish to keep the model made annotation and if there is a human one then delete it
@@ -475,16 +480,16 @@
 - since we saw that model was correct we need to keep model one
 - but first lets see the image with only human annotations
 
-![image](uploads/7cca68d812701b3e2dba5de0f336c6e7/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/eaa220a4-2cb8-4c47-af3e-1f5d8a0c8dc6)
 
 - there we can see that the gray car hasn't been annotated
 
-![image](uploads/a0890fa81cb9d6595aa735469814669b/image.png)
-![image](uploads/c22a6eda6aaa17c688d4dc3a70f64ff4/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/d4799255-eec4-4ca7-8957-d832d29ba293)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/e51b5fe9-a3ca-4374-9740-3c8922a9b47c)
 
 - now lets see image again
 
-![image](uploads/a0667ef500a889bc1163d319c3714874/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/69df1be0-1f01-4ac3-8843-9533116f09a8)
 
 - as you can see changes were written
 
@@ -496,27 +501,27 @@
 
 - If there is a need to upload a trained model into the system then it can be done at http://localhost:8080/swagger/#/Models%20Requests/post_models__project_id_
 
-![image](uploads/2e2277c78b0302942572948746de06b5/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/408a4117-00eb-41e8-ba55-563f9d2dc889)
 
 - only pytorch models can be uploaded. 
 - before we upload lets see project overview
 
-![image](uploads/badfb60a3303b237a419d96fabe71f7b/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/825c755c-4182-4875-83b8-70fca30d3afb)
 
 - there you can see latest model is 5
 - now if we upload a new model
 
-![image](uploads/1d3ae1eb162e8f4bcfa27f5a2f157edf/image.png)
-![image](uploads/c6bfb4d1b92cc64ede0e16471f4dd825/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/596704df-52ab-4fe8-b725-d0d709b6cc53)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/6e516c39-084e-4200-babb-f2fa697d01ab)
 
 - and see project overview again
 
-![image](uploads/52be9dc12148aa4cac3136459a218e1d/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/cbad111b-eae7-40b5-9cd1-8ed79c6c6da8)
 
 - it changes and sets the new one as it primary model. Also you may have noticed that epochs went down to 0 as it doesn't have any data about the new model
 - if we look it more closely at /models/model_id
 
-![image](uploads/d072a0b08041503bbab200c6139329fc/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/5c85e4ec-1bc4-4f87-9ade-f14ca76725ca)
 
 - there isn't any data about it and this is normal as it was just uploaded
 
