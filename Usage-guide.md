@@ -126,36 +126,45 @@
 
 - fill in the request body and project_id  
 
-![image](uploads/cfac61db8d4fd6771f8ee4aadf147de2/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/4b0df274-f74b-4a05-8c5f-2c0f3281780f)
+
 
 - "split" - When uploading data to project its necessary to tell the system which subset the uploaded data is going to belong. Allowed values are: "train", "test", "val" and "random". If you select random then the system splits the data it self.
 
 - To upload data click the "Add string item" 
 
-![image](uploads/765614f59c5b2d5820fa80ab0d5ce10a/image.png)  
+ 
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/2f87d713-c1e9-40b2-b2ee-a97cdb361de9)
+
 
 - then choose your file
 
-![image](uploads/c9876d155ebb2b90f484bf9f1bfadc79/image.png)  
+  
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/bac11fc0-5e89-4c61-bf55-3bc7cccff058)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/f51abbfc-beb5-4b6c-b5fe-88a2caf0cf39)
 
-![image](uploads/6c2bc8c949a8f19d40d395baa7fb2d41/image.png)  
+
+  
 
 - to add more data click "Add string item" and start over
 
-![image](uploads/ee72555ceb58999a6738347477c68bb3/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/e2490c49-a1a3-45c1-930c-9d6be8b26ea2)
+
 
 - Adding images 1 by 1 is tedious so you can also upload zip files
 - Currently only tar.gz files are accepted
 - Example tar can be found at https://drive.google.com/file/d/1OiuO67zMPZy3ZQx3YyR18T5qzk9h8kqX/view?usp=sharing
 
-![image](uploads/9fff2751c08e24cce78826d9eeb18a06/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/c6451bdf-3381-491b-b0fe-d056cc9763dc)
+
 
 - Its required that image and its annotation txt file share the same name. This way app can make a relation between them. 
 - Currently only jpg and png images can be uploaded. If image is missing its annotation file then that image is marked as failed and is not uploaded to the selected project but is still uploaded to the database. 
 - You need to provide txt later for that image if you want it to be used in that project. Also even if image doesn't have any annotations its still required to upload empty txt file.
 - When images are uploaded app should give you a following feedback
 
-![image](uploads/439755cfbf4ec7bb5ecf5d58a25a8f97/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/c491ff52-945d-4e24-9273-4816454f2740)
+
 
 </details>
 
@@ -176,20 +185,24 @@
 - go to http://localhost:5000/swagger/#/Project%20Requests/get_projects__project_id_
 - and enter your project id  
 
-![image](uploads/e5c279bd4305b473a29abac2a6833f8d/image.png)
-![image](uploads/8c1a3cd15578a9dc6f32e5d472304b51/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/064ddff0-8436-4b88-9b16-2db853ee22f9)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/b20c5a2e-c21c-4e13-b165-e37e4c9dffa5)
+
+
 
 - Response body has simple overview data about the project  
 - Since that project only had val images it didn't start training yet  
 - Lets upload train images to the project and see the response again  
 
-![image](uploads/c5e46cca7a49abb7d9e7cf663e7ec6cd/image.png) 
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/aabafc7d-0a82-4664-864a-e6641085113a)
+
 
 - As you can see now status is "busy". This mean that project is training  
 - since there aren't many images and we set "epochs" to 1 then it should't take long
 - After some time it'll go back to "idle" status  
 
-![image](uploads/e198f7613dc547eb37fefd6469283dce/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/de7e6bb2-37d1-4697-8780-77a2683268a2)
+
 
 </details>
 
@@ -201,36 +214,44 @@
 - Lets recreate error state
 - I have set batch size higher than I know my gpu can handle
 
-![image](uploads/6393db6920f9a111abeb8ee2ad763764/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/98d13622-f5b9-4332-91e1-d3baa19b5110)
+
 
 - Now I'll add this project to queue manually with the task "train"
 
-![image](uploads/dad76e46b43e129f9822ec43af0d01e4/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/a95a5108-1e26-49e1-b4e0-d3dd3c15da48)
+
 
 - Project is currently busy
 
-![image](uploads/a4073cdd586c5201e1ecf6c1bcfe9ab4/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/92519553-f77f-44af-8226-0498ae02f29d)
+
 
 - After some time it went into "error" state
 
-![image](uploads/3b125e1c5b19770a071f4dbcd4a6ed5f/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/53c3cd9a-cb47-483b-8c1a-8be7a606cbe4)
+
 
 - Projects in "error" state don't retrain models, but they can still be updated with new data
 - Only way to fix this is to change settings and lower "batch_size"
 
-![image](uploads/d7df269a85d8ec80b23f01cbe55caee3/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/01ab10d6-cdbd-44eb-92a2-786a285aa8c8)
+
 
 - After that project state changes
 
-![image](uploads/92faa865c79cd6f1660273724c981360/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/22f8b5f2-919a-4f47-8577-c45a540d3c5b)
+
 
 - Lets add it back to queue
 
-![image](uploads/f2006e7d437df57ccf940c940e9acd79/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/2f9ef0e2-b090-42d4-bb1d-1d290001d902)
+
 
 - And wait
 
-![image](uploads/0eab7afa431c0d3730ffa5b69fb0970b/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/e785b56c-39d2-49c8-a2d8-936655f3666f)
+
 
 </details>
 
@@ -240,12 +261,14 @@
 - go to http://localhost:5000/swagger/#/Queue%20Requests/get_queue
 - and click execute
 
-![image](uploads/fc69ece14f5b3de7f175103a32bb004b/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/77db0bf3-aa32-4537-a75e-e03377e166eb)
+
 
 - you can see the current queue. As you can see its empty
 - go to http://localhost:5000/swagger/#/Queue%20Requests/post_queue
 
-![image](uploads/0b5c45e1796e2bd3525cab9b80e1d932/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/9ee9e780-8b65-4335-bfb0-d9868511a4c7)
+
 
 - "tasks" - there are 3 tasks a project can do. 
 - "train" - trains new model for that project
@@ -261,20 +284,22 @@
 - go to http://localhost:5000/swagger/#/Project%20Requests/get_projects__project_id__models
 - enter project id and query parameters  
 
-![image](uploads/59ec3f85644ed25bf0ed46144448e9b2/image.png)
-![image](uploads/efdd498e96ddd8b340fdf45062feab1a/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/af2088cc-2fbb-4d7e-921d-48d991b49c2e)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/8ae7d8f3-e823-4f6c-ba8a-eb1fd93dd2a7)
+
 
 - here we can see general info about the model
 - to see more go to http://localhost:5000/swagger/#/Models%20Requests/get_models__model_id_
 - and enter a model id, lets use id 39  
 
-![image](uploads/42975dd9d79eca7a7a60c5376da0ebb5/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/ecfc95ac-500c-4ad1-9f6d-a5de161e1b43)
+
 
 - it shows all the images, epochs and results about the model
 - if you wish to download this model go to http://localhost:5000/swagger/#/Models%20Requests/get_models__model_id__download
 - and enter the model id  
 
-![image](uploads/c8f4728edf2e12dac1b6ae1e2ea6bcb2/image.png)
+![image](https://github.com/blaccerik/dynamic-yolo/assets/73612140/d37117a6-2c9c-492d-ad9b-67f1f8660050)
 
 - it will generate a link for you to download this model
 
